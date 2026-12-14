@@ -1,0 +1,21 @@
+name: partspec
+description: 13,542 verified STEP CAD models and 73 parametric generators for AI agents. No login or API key.
+homepage: https://partspec.dev
+remote:
+  type: http
+  url: https://mcp.partspec.dev/mcp
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      partspecMcpUrl:
+        type: string
+        default: https://mcp.partspec.dev/mcp
+        description: Remote endpoint the bridge forwards to.
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'partspec-mcp'],
+      env: { PARTSPEC_MCP_URL: config.partspecMcpUrl || 'https://mcp.partspec.dev/mcp' }
+    })

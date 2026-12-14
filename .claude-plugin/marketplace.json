@@ -1,0 +1,15 @@
+{
+  "name": "partspec",
+  "owner": { "name": "PartSpec", "url": "https://partspec.dev" },
+  "plugins": [
+    {
+      "name": "partspec",
+      "source": "./",
+      "description": "PartSpec skill and remote MCP server for verified STEP CAD models and parametric generators.",
+      "version": "1.0.0",
+      "homepage": "https://partspec.dev",
+      "license": "MIT",
+      "keywords": ["cad", "step", "mcp", "agent-skills"]
+    }
+  ]
+}
