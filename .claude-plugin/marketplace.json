@@ -5,7 +5,7 @@
     {
       "name": "partspec",
       "source": "./",
-      "description": "PartSpec skill and remote MCP server for verified STEP CAD models and parametric generators.",
+      "description": "PartSpec skill and remote MCP server: 13,635 STEP CAD models (1,419 default trusted) and 80 parametric generators.",
       "version": "1.0.0",
       "homepage": "https://partspec.dev",
       "license": "MIT",

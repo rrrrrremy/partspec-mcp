@@ -1,6 +1,6 @@
 {
   "name": "partspec",
-  "description": "Find, generate, verify, and place CAD STEP models from PartSpec: 13,542 STEP models and 73 parametric generators for AI agents.",
+  "description": "Find, generate, verify, and place CAD STEP models from PartSpec: 13,635 STEP models (1,419 default trusted) and 80 parametric generators for AI agents.",
   "version": "1.0.0",
   "author": { "name": "PartSpec", "url": "https://partspec.dev" },
   "homepage": "https://partspec.dev",

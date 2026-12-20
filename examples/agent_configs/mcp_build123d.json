@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "partspec": {
+      "type": "http",
+      "url": "https://mcp.partspec.dev/mcp"
+    },
+    "build123d": {
+      "command": "uvx",
+      "args": ["build123d-mcp"]
+    }
+  }
+}

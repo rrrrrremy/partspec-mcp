@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "partspec": {
+      "type": "http",
+      "url": "https://mcp.partspec.dev/mcp"
+    },
+    "cadquery": {
+      "command": "uvx",
+      "args": ["cadquery-mcp"]
+    }
+  }
+}

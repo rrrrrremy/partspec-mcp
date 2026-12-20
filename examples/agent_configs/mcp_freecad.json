@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "partspec": {
+      "type": "http",
+      "url": "https://mcp.partspec.dev/mcp"
+    },
+    "freecad": {
+      "command": "uvx",
+      "args": ["freecad-mcp"]
+    }
+  }
+}

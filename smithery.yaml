@@ -1,5 +1,5 @@
 name: partspec
-description: 13,542 verified STEP CAD models and 73 parametric generators for AI agents. No login or API key.
+description: 13,635 STEP CAD models (1,419 default trusted) and 80 parametric generators for AI agents. No login or API key.
 homepage: https://partspec.dev
 remote:
   type: http
