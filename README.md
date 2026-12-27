@@ -4,6 +4,8 @@
 
 [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=partspec&config=eyJ1cmwiOiJodHRwczovL21jcC5wYXJ0c3BlYy5kZXYvbWNwIn0%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_PartSpec-0098FF?logo=visualstudiocode&logoColor=white)](vscode:mcp/install?%7B%22name%22%3A%22partspec%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.partspec.dev%2Fmcp%22%7D)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/partspec-dev-b47b06e7/badge.svg)](https://www.tensorblock.co/mcp/servers/partspec-dev-b47b06e7)
+
 
 Stdio MCP bridges and an agent skill for [PartSpec](https://partspec.dev). The live catalog holds 13,635 STEP models and 80 on-demand parametric OpenCASCADE generators. By verification tier, the catalog contains 1,366 `standard_parametric` parts, 53 `datasheet_verified` parts, and 12,216 `open_normalized` imports. Default search returns the 1,419 trusted parts (`standard_parametric` and `datasheet_verified`), and `include_unverified=1` exposes the 12,216 `open_normalized` imports marked `trust: "unverified_import"`. Each part ships a `part.json` with a canonical coordinate frame, mounting holes, mating faces, keep-out zones, fit checks, and an SPDX license. Studio 3D renders are served at `preview.png` when available. No login and no API key are needed.
 
